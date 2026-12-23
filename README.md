@@ -44,9 +44,9 @@ flowchart TB
 
 | Farbe | Bedeutung |
 |---|---|
-| 🟩 Grün | Bleibt auf dem eigenen Rechner |
-| 🟦 Blau | Cloud, sieht nur Platzhalter |
-| 🟥 Rot | Wird gar nicht verarbeitet |
+| Grün | Bleibt auf dem eigenen Rechner |
+| Blau | Cloud, sieht nur Platzhalter |
+| Rot | Wird gar nicht verarbeitet |
 
 ## Was gilt als sensibel?
 
@@ -94,13 +94,13 @@ dann nicht gefunden.
 
 Alle Angaben sind erfunden.
 
-**Original, bleibt lokal:**
+Original, bleibt lokal:
 
 > Hallo, mein Name ist Erika Beispiel, ich wohne in der Musterstraße 12, 12345
 > Musterstadt. Mein Internet fällt seit Montag jeden Abend gegen 20 Uhr für zehn Minuten
 > aus. Die Kundennummer ist KD-0000-4711.
 
-**Das bekommt das große Modell:**
+Das bekommt das große Modell:
 
 > Hallo, mein Name ist [PERSON_1], ich wohne in der [ADRESSE_1], [ORT_1]. Mein Internet
 > fällt seit Montag jeden Abend gegen 20 Uhr für zehn Minuten aus. Die Kundennummer ist
@@ -113,12 +113,12 @@ Im Text stehen Platzhalter wie [PERSON_1]. Übernimm sie genau so und erfinde ke
 echten Angaben. Derselbe Platzhalter meint immer dieselbe Person oder Sache.
 ```
 
-**Antwort des großen Modells:**
+Mögliche Antwort des großen Modells:
 
 > Hallo [PERSON_1], da der Ausfall immer zur gleichen Uhrzeit auftritt, prüfen Sie bitte
 > zuerst das Protokoll des Routers.
 
-**Nach dem Zurücksetzen auf meinem Rechner:**
+Nach dem Zurücksetzen auf meinem Rechner:
 
 > Hallo Erika Beispiel, da der Ausfall immer zur gleichen Uhrzeit auftritt, prüfen Sie
 > bitte zuerst das Protokoll des Routers.
@@ -128,11 +128,9 @@ echten Angaben. Derselbe Platzhalter meint immer dieselbe Person oder Sache.
 Für die Lösung zählt, was passiert ist und wie die Dinge zusammenhängen. Der echte Name
 ändert daran meistens nichts.
 
-- **Gleiche Angabe, gleicher Platzhalter:** So bleibt klar, wer gemeint ist, auch wenn
-  mehrere Personen vorkommen.
-- **Die Art bleibt sichtbar:** `[PERSON_1]` und `[ORT_1]` sagen dem Modell, worum es geht.
-- **Die Sache bleibt stehen:** Uhrzeiten, Fehlermeldungen und Abläufe werden nicht pauschal
-  ersetzt.
+Dieselbe Angabe bekommt immer denselben Platzhalter. So bleibt klar, wer gemeint ist, auch
+wenn mehrere Personen vorkommen. An `[PERSON_1]` oder `[ORT_1]` erkennt das Modell außerdem,
+worum es geht. Uhrzeiten, Fehlermeldungen und Abläufe werden nicht pauschal ersetzt.
 
 Hängt die Antwort von der ersetzten Angabe ab, klappt es nicht. Fragen zu einem
 bestimmten Ort oder zu einem IP-Bereich beantwortet dann besser das lokale Modell.
@@ -165,7 +163,7 @@ keine Garantie für andere Texte.
 
 ## Grenzen
 
-Das ist **Pseudonymisierung, keine Anonymisierung**. Über die Zuordnung lassen sich die
+Das ist Pseudonymisierung und keine Anonymisierung. Über die Zuordnung lassen sich die
 Daten wiederherstellen, und auch der restliche Text kann eine Person verraten. "Die
 einzige Zahnärztin im Dorf" bleibt erkennbar, obwohl kein Name mehr dasteht.
 
