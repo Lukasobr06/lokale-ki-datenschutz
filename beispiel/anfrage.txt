@@ -1,0 +1,5 @@
+Hallo, mein Name ist Erika Beispiel, ich wohne in der Musterstraße 12, 12345 Musterstadt.
+Mein Internet fällt seit Montag jeden Abend gegen 20 Uhr für zehn Minuten aus.
+Der Router hat die Adresse 192.0.2.15, die Kundennummer ist KD-0000-4711.
+Erreichbar bin ich unter erika@example.org oder 030 23125 000.
+Bitte schreiben Sie Erika Beispiel eine kurze Antwort mit den nächsten Schritten.

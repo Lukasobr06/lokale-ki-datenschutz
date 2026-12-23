@@ -1,0 +1,5 @@
+begriffe.txt
+*.maskiert.txt
+*.zuordnung.json
+*.fertig.txt
+__pycache__/

@@ -1,0 +1,3 @@
+# ART: Begriff
+PERSON: Erika Beispiel
+KENNUNG: KD-0000-4711
